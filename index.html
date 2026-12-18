@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Hegic: Compensation Checker</title>
+    <script type="module" crossorigin src="/assets/index-Dn75IF_4.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-aWu07K2P.css">
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <svg width="60" height="44" viewBox="0 0 60 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M42.6923 22.6754H43.8462H45V34.2544H42.6923V22.6754Z" fill="white"/>
+          <path d="M42.6923 20.3596C42.6923 19.7201 43.2089 19.2017 43.8462 19.2017C44.4834 19.2017 45 19.7201 45 20.3596C45 20.9991 44.4834 21.5175 43.8462 21.5175C43.2089 21.5175 42.6923 20.9991 42.6923 20.3596Z" fill="white"/>
+          <path d="M47.3077 28.4649C47.3077 25.2674 49.6154 22.6754 53.6538 22.6754C56.5385 22.6754 59.2974 24.3339 59.999 26.6659L57.7428 27.2725C57.1681 25.732 55.1319 24.9912 53.6538 24.9912C51.6703 24.9912 49.6154 26.1491 49.6154 28.4649C49.6154 30.7807 51.6703 31.9386 53.6538 31.9386C55.1319 31.9386 57.1705 31.1378 57.7441 29.5951L60 30.2017C59.2995 32.5354 56.5385 34.2544 53.6538 34.2544C49.6154 34.2544 47.3077 31.6623 47.3077 28.4649Z" fill="white"/>
+          <path d="M35.7692 38.8859C38.3112 38.8859 40.3733 36.8237 40.3846 34.2754C40.3802 33.276 40.0602 32.3365 39.5196 31.5817C40.0874 30.6819 40.3846 29.6124 40.3846 28.4649C40.3846 25.2674 38.0769 22.6754 34.0385 22.6754C30 22.6754 27.6923 25.2674 27.6923 28.4649C27.6923 31.6623 30 34.2544 34.0385 34.2544C35.5615 34.2544 36.8384 33.8857 37.8381 33.2549C37.9901 33.5628 38.0761 33.8876 38.0769 34.2544C38.0652 35.5232 37.0364 36.5701 35.7692 36.5701H29.4631L28.8462 38.8809L35.7692 38.8859ZM34.0385 24.9912C32.1267 24.9912 30 26.1491 30 28.4649C30 30.7807 32.1267 31.9386 34.0385 31.9386C35.9502 31.9386 38.0769 30.7807 38.0769 28.4649C38.0769 26.1491 35.9502 24.9912 34.0385 24.9912Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+          <path d="M0 18.0438H2.30769V24.9912H9.23077V18.0438H11.5385V34.2544H9.23077V27.307H2.30769V34.2544H0V18.0438Z" fill="white"/>
+          <path d="M13.8462 28.4649C13.8462 25.2674 16.1538 22.6754 20.1923 22.6754C23.0769 22.6754 26.2402 24.9505 26.511 27.8671L16.8365 30.4728C17.6179 31.45 18.9505 31.9386 20.1923 31.9386C21.4599 31.9386 22.822 31.4295 23.596 30.4113L26.428 29.6499C25.9243 32.2789 23.0769 34.2544 20.1923 34.2544C16.1538 34.2544 13.8462 31.6623 13.8462 28.4649ZM20.1923 24.9912C21.9231 24.9912 23.0769 25.5701 23.419 26.3054L16.1597 28.2573C16.2827 26.0799 18.4615 24.9912 20.1923 24.9912Z" fill-rule="evenodd" clip-rule="evenodd" fill="white"/>
+          <path d="M49.6154 9.35966L43.8462 15.1491V18.0439L49.6154 12.2544L51.9231 14.5702L60 3.57019L51.9231 11.6755L49.6154 9.35966Z" fill="#16CA83"/>
+          </svg>          
+      </div>
+    </header>
+    <main>
+      <div class="lookup">
+        <div class="glow" aria-hidden="true"></div>
+        <h1>Compensation Checker</h1>
+        <p>
+          Check your balances and see how much compensation you are eligible to receive following the recent <a href="https://www.hegic.co/app#/what-happened-whats-next">attacks.</a>
+        </p>
+        <form novalidate>
+          <div class="search">
+            <div class="address-field">
+              <svg
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <circle cx="10" cy="10" r="7" />
+                <path d="m15 15 6 6" />
+              </svg>
+              <input
+                id="query"
+                aria-label="Ethereum wallet address"
+                placeholder="Ethereum wallet address (0x…)"
+                required
+                aria-describedby="address-error"
+                spellcheck="false"
+                autocapitalize="none"
+              />
+            </div>
+            <button type="submit">
+              Check
+            </button>
+          </div>
+          <p id="address-error" role="alert"></p>
+          <div class="results" aria-live="polite" aria-atomic="true">
+            <div>
+              <label for="first">Wallet Balance</label>
+              <output id="first" for="query">—</output>
+            </div>
+            <div>
+              <label for="second">Stake'n'Cover Balance</label>
+              <output id="second" for="query">—</output>
+            </div>
+          </div>
+        </form>
+        <div class="warning" role="note" aria-label="Warning">
+          <svg
+            width="20"
+            height="20"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M10.3 4a2 2 0 0 1 3.4 0l8 14a2 2 0 0 1-1.7 3H4a2 2 0 0 1-1.7-3Z" />
+            <path d="M12 9v4m0 4h.01" />
+          </svg>
+          <p>
+            Although support for HEGIC has been discontinued, we strongly advise you not to transfer your existing tokens, as they will be required for the compensation process.
+          </p>
+        </div>
+      </div>
+      <section>
+        <h2>FAQ</h2>
+        <details id="about">
+          <summary>Where do these balance values come from?</summary>
+          <p>
+            Wallet balances are based on snapshots taken at block 26571753 on Ethereum Mainnet and block 530807717 on Arbitrum Mainnet, reflecting the state of both networks as of approximately 14:28 UTC on December 6, 2026.
+          </p>
+          <p>
+            Stake'n'Cover balances reflect the amounts staked at the beginning of Epoch 38.
+          </p>          
+        </details>
+        <details>
+          <summary>How will the compensation process work?</summary>
+          <p>
+            If you have a positive balance displayed on this page, you will receive compensation in the form of a new liquid token as part of the rollout scheduled to begin in early Q1 2027.
+          </p>
+          <p>
+            Until the exact conversion ratio is announced, use the displayed USD value as a guide. It is calculated by multiplying the amount of HEGIC by its price prior to the first attack.
+          </p>
+          <p>
+            Further details will be announced later.
+          </p>
+        </details>
+        <details>
+          <summary>My balances appear to be incorrect. What should I do?</summary>
+          <p>Contact us by email at <a href="mailto:help@hegic.co"  target="_blank" rel="noopener noreferrer">help@hegic.co</a> or message HegicOptions on <a href="https://discord.gg/qetXwcRqur" target="_blank" rel="noopener noreferrer">Discord.</a>
+        </details>
+      </section>
+    </main>
+    <footer>
+      <nav aria-label="Social links">
+        <a
+          href="https://discord.gg/qetXwcRqur"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Discord"
+        >
+          <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M20.3 4.5a19 19 0 0 0-4.7-1.4l-.6 1.3a17 17 0 0 0-6 0l-.6-1.3a19 19 0 0 0-4.7 1.4C.7 9 .1 13.3.5 17.5a19 19 0 0 0 5.8 3l1.2-2a12 12 0 0 1-1.9-.9l.5-.4a14 14 0 0 0 11.8 0l.5.4a12 12 0 0 1-1.9.9l1.2 2a19 19 0 0 0 5.8-3c.5-5.1-.8-9.4-3.2-13ZM8.2 15.2a2 2.3 0 1 1 0-4.6 2 2.3 0 1 1 0 4.6Zm7.6 0a2 2.3 0 1 1 0-4.6 2 2.3 0 1 1 0 4.6Z"
+            />
+          </svg>
+        </a>
+        <a href="https://x.com/HegicOptions" target="_blank" rel="noopener noreferrer" aria-label="X">
+          <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+            <path
+              d="M18.9 2H22l-7.5 8.6L23.3 22h-6.9L11 15l-6.2 7H1.7l7.8-8.9L1 2h7.1l4.9 6.5L18.9 2Zm-1.1 18h1.9L7 3.9H5Z"
+            />
+          </svg>
+        </a>
+      </nav>
+      <a href="mailto:help@hegic.co">help@hegic.co</a>
+    </footer>
+  </body>
+</html>
